@@ -1,0 +1,45 @@
+-> Internet Protocols
+  - Internet protocols are the rules that define how data is formatted, sent, and received over the internet.
+  - Every device on the internet has a unique IP address to identify it.
+  - IP ensures data packets reach the correct destination.
+
+-> TCP Protocol (Transmission Control Protocol)
+  - TCP is a protocol used to send data reliably over the internet.
+  - Ensures data is received in correct order without loss.
+  - Widely used for web pages, emails, and file transfer because reliability is important.
+
+-> How TCP establishes connection (3-Way Handshake)
+  - SYN (Synchronize)
+    • Client sends SYN packet to server to start connection.
+
+  - SYN-ACK
+    • Server responds with SYN-ACK to acknowledge request.
+
+  - ACK (Acknowledge)
+    • Client sends ACK to confirm connection is established.
+
+  - After this handshake, data transfer begins.
+
+-> UDP Protocol (User Datagram Protocol)
+  - UDP is a protocol used for fast data transfer.
+  - Does not guarantee delivery or order of packets.
+  - Used for streaming, gaming, and live video where speed is more important than reliability.
+
+-> How UDP establishes connection
+  - UDP is connectionless.
+  - UDP does not establish a connection before sending data.
+  - Data packets are sent without handshake.
+  - Receiver may get packets out of order or miss some, but speed is fast.
+
+-> Difference between TCP and UDP
+  - TCP
+    • Reliable, connection-oriented.
+    • Ensures all packets arrive in correct order.
+    • Slower due to handshakes and error-checking.
+    • Used for websites, emails, file transfers.
+
+  - UDP
+    • Fast, connectionless.
+    • No guarantee of delivery or order.
+    • Faster because no handshake or error-checking.
+    • Used for video calls, online games, streaming.
